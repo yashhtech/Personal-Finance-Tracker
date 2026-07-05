@@ -99,11 +99,7 @@ Personal-Finance-Tracker/
 
 ---
 
-## 📈 Financial Analytics
 
-![Analytics](./screenshots/analytics.png)
-
----
 
 # ⚙️ Installation & Setup
 
